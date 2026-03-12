@@ -1,9 +1,6 @@
 # Ignore virtual environment
 ve/
 
-# Ignore compiled Python files
-*.pyc
+# Python cache files
 __pycache__/
-
-# Optional: ignore Jupyter checkpoint files
-.ipynb_checkpoints/
+*.pyc
