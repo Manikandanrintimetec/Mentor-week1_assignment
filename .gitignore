@@ -1,11 +1,4 @@
-# Ignore virtual environment
-ve/
-
-# Python cache files
-__pycache__/
+node_modules/
 *.pyc
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# VS Code settings
-.vscode/
+*.env
+logs/
