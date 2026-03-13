@@ -1,4 +1,6 @@
-node_modules/
+# Ignore Python virtual environment
+ve/
+__pycache__/
 *.pyc
-*.env
-logs/
+.DS_Store
+.ipynb_checkpoints
